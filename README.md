@@ -4,7 +4,6 @@
 
 The agent uses Large Language Model (LLM) reasoning and tool calling to collect and analyze information from multiple web sources while following strict citation and verification guidelines.
 
-Developed as part of the **Nexlevr Agentic AI Developer Internship – Intermediate Track (Quest 1)**.
 
 ---
 
